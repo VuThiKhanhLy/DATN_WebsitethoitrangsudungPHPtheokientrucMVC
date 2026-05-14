@@ -1,0 +1,88 @@
+/* ============================================================
+   CATEGORY MANAGEMENT - Column Alignment Styling
+   ============================================================ */
+
+.category-table-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+#myDataTable th {
+    vertical-align: middle !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    padding: 1.25rem 1rem !important;
+    border-bottom: 2px solid #f1f5f9 !important;
+}
+
+#myDataTable td {
+    vertical-align: middle !important;
+    padding: 1rem !important;
+    color: #475569 !important;
+    font-weight: 500 !important;
+}
+
+/* Category Identity Column */
+.category-identity {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.category-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    object-fit: contain;
+    background: #f8fafc;
+    border: 1px solid #f1f5f9;
+}
+
+.category-name {
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 0;
+}
+
+/* Ensure consistent vertical alignment for buttons and badges */
+.status-badge-premium {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-width: 100px;
+}
+
+.btn-group .btn {
+    padding: 0.4rem 0.75rem !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-group .btn i {
+    font-size: 1.1rem;
+}
+
+/* Column widths to maintain "straightness" */
+#myDataTable th:nth-child(1),
+#myDataTable td:nth-child(1) {
+    width: 40%;
+}
+
+#myDataTable th:nth-child(2),
+#myDataTable td:nth-child(2) {
+    width: 20%;
+}
+
+#myDataTable th:nth-child(3),
+#myDataTable td:nth-child(3) {
+    width: 20%;
+}
+
+#myDataTable th:nth-child(4),
+#myDataTable td:nth-child(4) {
+    width: 20%;
+}
